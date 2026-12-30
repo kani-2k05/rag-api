@@ -1,0 +1,4 @@
+# RAG API
+# Architecture
+'''mermaid
+'''
